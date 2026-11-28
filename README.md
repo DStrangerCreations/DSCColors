@@ -1,5 +1,8 @@
 # dsc-colors
 
+[![CI](https://github.com/DStrangerCreations/DSCColors/actions/workflows/ci.yml/badge.svg)](https://github.com/DStrangerCreations/DSCColors/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Tiny, dependency-free colour toolkit for JavaScript and TypeScript:
 **conversions**, **colour-harmony palettes**, **WCAG contrast checks** and **colour manipulation**.
 
