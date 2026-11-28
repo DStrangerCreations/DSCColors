@@ -19,3 +19,4 @@ export {
   toHsv,
   toRgb,
 } from "./convert.js";
+export { HARMONY_TYPES, complement, harmony, rotateHue, type HarmonyType } from "./harmony.js";
