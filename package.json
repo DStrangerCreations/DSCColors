@@ -1,0 +1,53 @@
+{
+  "name": "dsc-colors",
+  "version": "0.1.0",
+  "description": "Tiny, dependency-free colour toolkit: conversions, colour-harmony palettes and WCAG contrast checks.",
+  "keywords": [
+    "color",
+    "colour",
+    "palette",
+    "harmony",
+    "complementary",
+    "triadic",
+    "contrast",
+    "wcag",
+    "accessibility",
+    "hex",
+    "hsl",
+    "hsv"
+  ],
+  "license": "MIT",
+  "author": "DStrangerCreations",
+  "homepage": "https://github.com/DStrangerCreations/DSCColors#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DStrangerCreations/DSCColors.git"
+  },
+  "bugs": "https://github.com/DStrangerCreations/DSCColors/issues",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
