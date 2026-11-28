@@ -1,0 +1,21 @@
+/**
+ * dsc-colors – tiny, dependency-free colour toolkit.
+ * Conversions, colour-harmony palettes, WCAG contrast checks and colour manipulation.
+ */
+export type { ColorInput, Hsl, Hsv, Rgb } from "./types.js";
+export {
+  formatHsl,
+  formatRgb,
+  hexToRgb,
+  hslToRgb,
+  hsvToRgb,
+  isValidColor,
+  normalizeHue,
+  rgbToHex,
+  rgbToHsl,
+  rgbToHsv,
+  toHex,
+  toHsl,
+  toHsv,
+  toRgb,
+} from "./convert.js";
